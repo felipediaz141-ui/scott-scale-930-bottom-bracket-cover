@@ -4,6 +4,10 @@
 
 A 3D-printable replacement cover for the internal cable routing opening on the underside of the frame near the bottom bracket. Print **one part**. The flat face points outwards and a continuous rounded snap lip runs around the inside.
 
+> **Original SCOTT kit 297133** · [EAN 7615523830282](https://r2-bike.com/SCOTT-Cable-Guide-Kit-Downtube-Cover-Scale-Carbon-2023)
+>
+> The [2023 Scale manual, p. 9](https://asset-misc.scott-sports.com/Sca/Scale_Manual_A4_2023_BIKE_SCOTT-Sports_EN_2027701_4.pdf#page=9) lists the cable guide and downtube cover kit for carbon frames as `SCO CABLE GUIDE KIT DT COV.SCALE CB 23`. The STL reproduces only the bottom bracket access cover.
+
 **[Download the print-ready STL](https://github.com/felipediaz141-ui/scott-scale-930-bottom-bracket-cover/releases/download/v3.0.0/scott-scale-930-cover-v3-49x39.stl)** · [Editable Blender model](https://github.com/felipediaz141-ui/scott-scale-930-bottom-bracket-cover/releases/download/v3.0.0/scott-scale-930-cover-v3.blend) · [Download the full project](https://github.com/felipediaz141-ui/scott-scale-930-bottom-bracket-cover/archive/refs/tags/v3.0.0.zip)
 
 ![Inside of the V3 cover in print orientation, showing a continuous rounded lip facing up](images/cover.png)

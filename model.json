@@ -19,6 +19,17 @@
   "purpose": "Cover for the internal cable routing opening below the bottom bracket",
   "design": "One piece with a continuous rounded retention lip",
   "official_product": false,
+  "original_kit": {
+    "manufacturer": "SCOTT",
+    "part_number": "297133",
+    "designation": "SCO CABLE GUIDE KIT DT COV.SCALE CB 23",
+    "ean_13": "7615523830282",
+    "component_reproduced": "Bottom bracket access cover only",
+    "manual_page": 9,
+    "manual_es": "https://asset-misc.scott-sports.com/Sca/Scale_Manual_A4_2023_BIKE_SCOTT-Sports_ES_2029976_2.pdf#page=9",
+    "manual_en": "https://asset-misc.scott-sports.com/Sca/Scale_Manual_A4_2023_BIKE_SCOTT-Sports_EN_2027701_4.pdf#page=9",
+    "ean_source": "https://r2-bike.com/SCOTT-Cable-Guide-Kit-Downtube-Cover-Scale-Carbon-2023"
+  },
   "fit_report": {
     "brand": "Scott",
     "model": "Scale 930",

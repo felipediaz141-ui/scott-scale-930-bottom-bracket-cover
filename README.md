@@ -4,6 +4,10 @@
 
 Tapa de repuesto imprimible en 3D para la abertura de acceso al cableado bajo el pedalier. La V3 se imprime en **una sola pieza**. La cara lisa queda hacia fuera y la pestaña redondeada recorre todo el perímetro interior.
 
+> **Kit original SCOTT 297133** · [EAN 7615523830282](https://r2-bike.com/SCOTT-Cable-Guide-Kit-Downtube-Cover-Scale-Carbon-2023)
+>
+> El [manual de la Scale 2023, pág. 9](https://asset-misc.scott-sports.com/Sca/Scale_Manual_A4_2023_BIKE_SCOTT-Sports_ES_2029976_2.pdf#page=9) identifica el kit de guías de cable y tapa del tubo diagonal para cuadros de carbono como `SCO CABLE GUIDE KIT DT COV.SCALE CB 23`. El STL reproduce únicamente la tapa inferior del pedalier.
+
 **[Descargar el STL para imprimir](https://github.com/felipediaz141-ui/scott-scale-930-bottom-bracket-cover/releases/download/v3.0.0/scott-scale-930-cover-v3-49x39.stl)** · [Modelo editable en Blender](https://github.com/felipediaz141-ui/scott-scale-930-bottom-bracket-cover/releases/download/v3.0.0/scott-scale-930-cover-v3.blend) · [Descargar el proyecto completo](https://github.com/felipediaz141-ui/scott-scale-930-bottom-bracket-cover/archive/refs/tags/v3.0.0.zip)
 
 ![Vista interior de la tapa V3 en su orientación de impresión, con la pestaña continua hacia arriba](images/cover.png)
