@@ -1,0 +1,85 @@
+{
+  "name": {
+    "es": "Tapa de acceso al pedalier para Scott Scale 930",
+    "en": "Scott Scale 930 bottom bracket access cover"
+  },
+  "version": "3.0.0",
+  "repository": "https://github.com/felipediaz141-ui/scott-scale-930-bottom-bracket-cover",
+  "creator": "https://github.com/felipediaz141-ui",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "documentation": {
+    "es": "README.md",
+    "en": "README.en.md"
+  },
+  "images": {
+    "interior": "images/cover.png",
+    "side": "images/side-profile.png"
+  },
+  "purpose": "Cover for the internal cable routing opening below the bottom bracket",
+  "design": "One piece with a continuous rounded retention lip",
+  "official_product": false,
+  "fit_report": {
+    "brand": "Scott",
+    "model": "Scale 930",
+    "model_year": 2023,
+    "frame_material": "carbon",
+    "size": "M",
+    "printed_and_fitted": true,
+    "frames_reported": 1,
+    "internal_clearance_measured": false,
+    "other_sizes_verified": false
+  },
+  "dimensions_mm": {
+    "outer": {
+      "length": 49,
+      "width": 39,
+      "height": 7
+    },
+    "reference_opening_approx": {
+      "length": 40,
+      "width": 30
+    },
+    "neck": {
+      "length": 39.6,
+      "width": 29.6,
+      "height": 3
+    },
+    "lip": {
+      "length": 41.3,
+      "width": 31.3,
+      "overhang_per_side": 0.85
+    },
+    "base_thickness": 1.6,
+    "insertion_depth": 5.4,
+    "clearance_per_side_at_neck": 0.2
+  },
+  "suggested_print_settings": {
+    "process": "FDM",
+    "material": "TPU 95A",
+    "nozzle_mm": 0.4,
+    "layer_height_mm": 0.2,
+    "wall_count": 3,
+    "scale_percent": 100,
+    "orientation": "Flat exterior face on the bed, lip facing up",
+    "parts_to_print": 1
+  },
+  "files": {
+    "print": {
+      "path": "print/scott-scale-930-cover-v3-49x39.stl",
+      "format": "STL",
+      "units": "mm",
+      "triangles": 24992,
+      "components": 1,
+      "watertight": true,
+      "sha256": "48311d143b5775fb1c7fd23f44e459b82d45a51659e5ff611afa181102c79917"
+    },
+    "source": {
+      "path": "source/scott-scale-930-cover-v3.blend",
+      "format": "BLEND",
+      "tested_in": "Blender 5.3.0",
+      "modifier": "Cotas (mm)",
+      "sha256": "1514d516cc58ce4ba17248d8e6c575e5e37f5caacd0823c873c1ad0e4919dbc1"
+    }
+  }
+}
